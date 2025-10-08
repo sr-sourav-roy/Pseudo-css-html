@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS POSITIONS</title>
+    <style>
+        .swim-container{
+            position: relative;
+            border: 2px solid green;
+        }
+            
+        .box{
+            border: 2px dotted red;
+            width: 800px;
+        }
+        /* .ring{
+            position: relative;
+            left: 50px;
+            top: -70px;
+        } */
+         /* .ring{
+            position: absolute;
+            top: -30px;
+            left: 100px;
+         } */
+          /* .ring{
+            position: sticky;
+            top:0px;
+          } */
+           .ring {
+            position: fixed;
+            top: 300px;
+            left: 150px;
+           }
+          .dummy{
+            border: 1px solid blue;
+            width: 200px;
+            height: 200px;
+          }
+          .another{
+            border: 2px solid turquoise;
+          }
+    </style>
+</head>
+<body>
+    <h3>CSS POSITIONS</h3>
+    <ol>
+        <!-- Flow related -->
+        <li>Static</li>
+        <li>Relative: <small>current positon relative e koto tutu change hobe. and will not leave the current spot</small></li>
+        <li>Absolute: <small>will move its's own position and will move based on the root</small></li>
+        <!-- scroll related -->
+        <li>Fixed</li>
+        <li>Sticky</li>
+    </ol>
+    <div class="swim-container">
+        <div class="box boy"> css-html
+            <img src="image/boy-1.webp" alt="">
+        </div>
+        <div class="box ring">
+            <img src="image/chaka.webp" alt="">
+        </div>
+        <div class="box water">
+            <img src="image/water_ring.jpg" alt="">
+        </div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+    </div>
+    <div class="another">
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+    </div>
+</body>
+</html>
